@@ -2,7 +2,7 @@
 
 **`Graduada em Engenharia de Software & Desenvolvedora Frontend`**
 
-Graduanda em Engenharia de Software & Desenvolvedora Full-Stack Java, natural de Manaus (AM). Possui sólida base acadêmica e técnica em desenvolvimento web, estruturação de APIs e automação de processos. Focada na criação de soluções eficientes, escaláveis e com alto padrão de responsividade.
+Graduada em Engenharia de Software & Desenvolvedora Full-Stack Java, natural de Manaus (AM). Possui sólida base acadêmica e técnica em desenvolvimento web, estruturação de APIs e automação de processos. Focada na criação de soluções eficientes, escaláveis e com alto padrão de responsividade.
 
 <p align="left">
     <a href="https://github.com/Aldineia?tab=repositories&sort=stargazers">

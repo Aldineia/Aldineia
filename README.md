@@ -2,7 +2,7 @@
 
 **`Graduada em Engenharia de Software & Desenvolvedora Frontend`**
 
-Graduanda em Engenharia de Software no 7º período, natural de Manaus (AM). Possui sólida base acadêmica e técnica em desenvolvimento web, estruturação de APIs e automação de processos. Focada na criação de soluções eficientes, escaláveis e com alto padrão de responsividade.
+Graduanda em Engenharia de Software & Desenvolvedora Full-Stack Java, natural de Manaus (AM). Possui sólida base acadêmica e técnica em desenvolvimento web, estruturação de APIs e automação de processos. Focada na criação de soluções eficientes, escaláveis e com alto padrão de responsividade.
 
 <p align="left">
     <a href="https://github.com/Aldineia?tab=repositories&sort=stargazers">
@@ -88,6 +88,9 @@ Graduanda em Engenharia de Software no 7º período, natural de Manaus (AM). Pos
 ---
 
 ### 📂 Meus Principais Projetos
+
+- **[TaskFlow](https://github.com/Aldineia/taskflow)
+  Aplicação full stack de gerenciamento de tarefas com Java 21, Spring Boot, API REST, JPA/Hibernate, banco H2 e front-end em HTML, CSS e JavaScript.
 
 - **[API Gerenciador Escolar](https://github.com/Aldineia/api-gerenciador-escolar)**  
   *Desenvolvimento de endpoints para automação de rotinas acadêmicas e integração eficiente entre cliente e servidor.*
